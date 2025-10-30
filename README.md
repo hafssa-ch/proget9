@@ -1,4 +1,4 @@
-src/com/example/tp/
+src/
 │
 ├─ Exercice 1 : Calculatrice sécurisée
 │  ├─ Calculator.java    
@@ -8,13 +8,13 @@ src/com/example/tp/
 │  ├─ FileUtil.java      
 │  └─ MainFile.java      
 │
-├─ Exercice 3 : Validation d'utilisateur (Exception personnalisée)
+├─ Exercice 3 : Validation d'utilisateur 
 │  ├─ InvalidUserException.java   
 │  ├─ User.java                   
 │  └─ MainUser.java               
 │
-└─ Exercice 4 (Journalisation centralisée)
-   └─ ErrorLogger.java   // Utilisé par les Main*.java pour écrire dans error.log
+└─ Exercice 4
+   └─ ErrorLogger.java  
 
 
   # Exercice 1 :  Calculatrice Sécurisée 
